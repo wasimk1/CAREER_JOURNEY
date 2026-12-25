@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Angular build output
+dist/
+out-tsc/
+
+# Angular cache
+.angular/
+
+# Environment files (if containing secrets)
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage reports
+coverage/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Local environment configuration
+*.local
+
+# Test output
+test-results/
+playwright-report/
